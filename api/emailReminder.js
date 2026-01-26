@@ -8,7 +8,7 @@ const transporter = nodemailer.createTransport({
   service: "gmail",
   auth: {
     user: "pranavtavarej@gmail.com",
-    pass: "achqpvryuhyncpfi", // Gmail App Password
+    pass: "", // Gmail App Password
   },
 });
 
